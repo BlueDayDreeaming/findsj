@@ -1,68 +1,67 @@
-2026-11-01 06:58:56,455 - INFO - ============================================================
-2026-11-01 06:58:56,455 - INFO - Starting Stata Journal Database Update
-2026-11-01 06:58:56,456 - INFO - ============================================================
-2026-11-01 06:58:56,456 - INFO - 
+2026-12-01 16:47:21,878 - INFO - ============================================================
+2026-12-01 16:47:21,878 - INFO - Starting Stata Journal Database Update
+2026-12-01 16:47:21,878 - INFO - ============================================================
+2026-12-01 16:47:21,878 - INFO - 
 Step 1: Fetching article list from Stata Journal website...
-2026-11-01 06:58:56,456 - INFO - Fetching all articles from search page...
-2026-11-01 06:58:57,298 - INFO - Found 1276 articles (skipped 99 non-article entries)
-2026-11-01 06:58:57,299 - INFO - 
+2026-12-01 16:47:21,878 - INFO - Fetching all articles from search page...
+2026-12-01 16:47:22,612 - INFO - Found 1276 articles (skipped 99 non-article entries)
+2026-12-01 16:47:22,613 - INFO - 
 Step 2: Fetching citation information from CrossRef API...
-2026-11-01 06:58:57,299 - INFO - Total articles to process: 1276
-2026-11-01 06:59:00,425 - WARNING - Rate limit hit for DOI 10.1177/1536867x261450274. Waiting 60 seconds...
-2026-11-01 06:59:00,982 - WARNING - Rate limit hit for DOI 10.1177/1536867x261425780. Waiting 60 seconds...
-2026-11-01 06:59:20,143 - INFO - Progress: 50/1276 articles processed
-2026-11-01 06:59:49,493 - INFO - Progress: 100/1276 articles processed
-2026-11-01 07:00:07,197 - INFO - Progress: 150/1276 articles processed
-2026-11-01 07:00:13,995 - WARNING - Rate limit hit for DOI 10.1177/1536867x221106403. Waiting 60 seconds...
-2026-11-01 07:00:17,672 - INFO - Progress: 200/1276 articles processed
-2026-11-01 07:00:25,164 - WARNING - Rate limit hit for DOI 10.1177/1536867x211045558. Waiting 60 seconds...
-2026-11-01 07:00:40,424 - INFO - Progress: 250/1276 articles processed
-2026-11-01 07:01:11,300 - INFO - Progress: 300/1276 articles processed
-2026-11-01 07:01:26,662 - INFO - Progress: 350/1276 articles processed
-2026-11-01 07:01:29,997 - WARNING - Rate limit hit for DOI 10.1177/1536867x19830891. Waiting 60 seconds...
-2026-11-01 07:01:30,568 - WARNING - Rate limit hit for DOI 10.1177/1536867x19830893. Waiting 60 seconds...
-2026-11-01 07:01:51,117 - INFO - Progress: 400/1276 articles processed
-2026-11-01 07:02:20,933 - INFO - Progress: 450/1276 articles processed
-2026-11-01 07:02:37,498 - INFO - Progress: 500/1276 articles processed
-2026-11-01 07:02:46,869 - INFO - Progress: 550/1276 articles processed
-2026-11-01 07:02:56,235 - INFO - Progress: 600/1276 articles processed
-2026-11-01 07:03:04,030 - WARNING - Rate limit hit for DOI 10.1177/1536867x1401400305. Waiting 60 seconds...
-2026-11-01 07:03:06,485 - INFO - Progress: 650/1276 articles processed
-2026-11-01 07:03:21,496 - INFO - Progress: 700/1276 articles processed
-2026-11-01 07:03:35,881 - INFO - Progress: 750/1276 articles processed
-2026-11-01 07:03:50,247 - INFO - Progress: 800/1276 articles processed
-2026-11-01 07:03:50,777 - WARNING - Rate limit hit for DOI 10.1177/1536867x1201100405. Waiting 60 seconds...
-2026-11-01 07:04:06,073 - WARNING - Rate limit hit for DOI 10.1177/1536867x1101100211. Waiting 60 seconds...
-2026-11-01 07:04:18,687 - INFO - Progress: 850/1276 articles processed
-2026-11-01 07:04:48,137 - INFO - Progress: 900/1276 articles processed
-2026-11-01 07:05:04,675 - INFO - Progress: 950/1276 articles processed
-2026-11-01 07:05:08,102 - WARNING - Rate limit hit for DOI 10.1177/1536867x0800800310. Waiting 60 seconds...
-2026-11-01 07:05:09,202 - WARNING - Rate limit hit for DOI 10.1177/1536867x0800800203. Waiting 60 seconds...
-2026-11-01 07:05:27,922 - INFO - Progress: 1000/1276 articles processed
-2026-11-01 07:05:56,710 - INFO - Progress: 1050/1276 articles processed
-2026-11-01 07:06:11,505 - WARNING - Rate limit hit for DOI 10.1177/1536867x0600600107. Waiting 60 seconds...
-2026-11-01 07:06:13,144 - WARNING - Rate limit hit for DOI 10.1177/1536867x0600600113. Waiting 60 seconds...
-2026-11-01 07:06:19,694 - INFO - Progress: 1100/1276 articles processed
-2026-11-01 07:06:50,263 - INFO - Progress: 1150/1276 articles processed
-2026-11-01 07:07:15,042 - INFO - Progress: 1200/1276 articles processed
-2026-11-01 07:07:24,468 - INFO - Progress: 1250/1276 articles processed
-2026-11-01 07:07:27,883 - WARNING - Rate limit hit for DOI 10.1177/1536867x0100100104. Waiting 60 seconds...
-2026-11-01 07:08:28,332 - INFO - 
+2026-12-01 16:47:22,613 - INFO - Total articles to process: 1276
+2026-12-01 16:47:23,346 - WARNING - Rate limit hit for DOI 10.1177/1536867x261477565. Waiting 60 seconds...
+2026-12-01 16:47:23,937 - WARNING - Rate limit hit for DOI 10.1177/1536867x261477598. Waiting 60 seconds...
+2026-12-01 16:47:50,659 - INFO - Progress: 50/1276 articles processed
+2026-12-01 16:48:19,531 - INFO - Progress: 100/1276 articles processed
+2026-12-01 16:48:24,393 - WARNING - Rate limit hit for DOI 10.1177/1536867x231212446. Waiting 60 seconds...
+2026-12-01 16:48:32,174 - WARNING - Rate limit hit for DOI 10.1177/1536867x231175332. Waiting 60 seconds...
+2026-12-01 16:48:40,072 - INFO - Progress: 150/1276 articles processed
+2026-12-01 16:49:09,180 - INFO - Progress: 200/1276 articles processed
+2026-12-01 16:49:29,275 - WARNING - Rate limit hit for DOI 10.1177/1536867x211025835. Waiting 60 seconds...
+2026-12-01 16:49:33,291 - INFO - Progress: 250/1276 articles processed
+2026-12-01 16:49:47,403 - INFO - Progress: 300/1276 articles processed
+2026-12-01 16:50:01,414 - INFO - Progress: 350/1276 articles processed
+2026-12-01 16:50:14,967 - WARNING - Rate limit hit for DOI 10.1177/1536867x1801800201. Waiting 60 seconds...
+2026-12-01 16:50:15,676 - INFO - Progress: 400/1276 articles processed
+2026-12-01 16:50:36,830 - WARNING - Rate limit hit for DOI 10.1177/1536867x1701700305. Waiting 60 seconds...
+2026-12-01 16:50:37,391 - INFO - Progress: 450/1276 articles processed
+2026-12-01 16:51:07,283 - INFO - Progress: 500/1276 articles processed
+2026-12-01 16:51:26,317 - INFO - Progress: 550/1276 articles processed
+2026-12-01 16:51:39,517 - INFO - Progress: 600/1276 articles processed
+2026-12-01 16:51:49,260 - INFO - Progress: 650/1276 articles processed
+2026-12-01 16:51:57,094 - WARNING - Rate limit hit for DOI 10.1177/1536867x1301300406. Waiting 60 seconds...
+2026-12-01 16:52:00,282 - INFO - Progress: 700/1276 articles processed
+2026-12-01 16:52:05,324 - WARNING - Rate limit hit for DOI 10.1177/1536867x1301300210. Waiting 60 seconds...
+2026-12-01 16:52:24,362 - INFO - Progress: 750/1276 articles processed
+2026-12-01 16:52:53,369 - INFO - Progress: 800/1276 articles processed
+2026-12-01 16:53:04,525 - WARNING - Rate limit hit for DOI 10.1177/1536867x1101100214. Waiting 60 seconds...
+2026-12-01 16:53:11,084 - WARNING - Rate limit hit for DOI 10.1177/1536867x1101000407. Waiting 60 seconds...
+2026-12-01 16:53:11,673 - INFO - Progress: 850/1276 articles processed
+2026-12-01 16:53:41,189 - INFO - Progress: 900/1276 articles processed
+2026-12-01 16:54:07,960 - WARNING - Rate limit hit for DOI 10.1177/1536867x0800800410. Waiting 60 seconds...
+2026-12-01 16:54:24,021 - INFO - Progress: 1000/1276 articles processed
+2026-12-01 16:54:38,364 - INFO - Progress: 1050/1276 articles processed
+2026-12-01 16:54:52,150 - WARNING - Rate limit hit for DOI 10.1177/1536867x0500500408. Waiting 60 seconds...
+2026-12-01 16:54:53,399 - INFO - Progress: 1100/1276 articles processed
+2026-12-01 16:55:08,463 - INFO - Progress: 950/1276 articles processed
+2026-12-01 16:55:15,990 - INFO - Progress: 1150/1276 articles processed
+2026-12-01 16:55:30,161 - INFO - Progress: 1200/1276 articles processed
+2026-12-01 16:55:44,272 - INFO - Progress: 1250/1276 articles processed
+2026-12-01 16:55:52,612 - INFO - 
 Step 3: Saving to database files...
-2026-11-01 07:08:28,472 - INFO - ✅ Main database saved: /home/runner/work/findsj/findsj/findsj.dta
-2026-11-01 07:08:28,480 - INFO - ✅ Version info saved: /home/runner/work/findsj/findsj/findsj_version.dta
-2026-11-01 07:08:28,480 - INFO - 
+2026-12-01 16:55:52,699 - INFO - ✅ Main database saved: /home/runner/work/findsj/findsj/findsj.dta
+2026-12-01 16:55:52,703 - INFO - ✅ Version info saved: /home/runner/work/findsj/findsj/findsj_version.dta
+2026-12-01 16:55:52,703 - INFO - 
 ============================================================
-2026-11-01 07:08:28,480 - INFO - Database Update Summary
-2026-11-01 07:08:28,480 - INFO - ============================================================
-2026-11-01 07:08:28,480 - INFO - Total articles: 1276
-2026-11-01 07:08:28,480 - INFO - Year range: 2001 - 2026
-2026-11-01 07:08:28,481 - INFO - Articles with DOI: 1276
-2026-11-01 07:08:28,481 - INFO - Articles with authors: 1275
-2026-11-01 07:08:28,482 - INFO - Articles with abstract: 1050
-2026-11-01 07:08:28,482 - INFO - Average citations: 76.6
-2026-11-01 07:08:28,482 - INFO - Total citations: 97691
-2026-11-01 07:08:28,482 - INFO - ============================================================
-2026-11-01 07:08:28,486 - INFO - 📋 Update log saved: /home/runner/work/findsj/findsj/update_log.json
-2026-11-01 07:08:28,486 - INFO - 
+2026-12-01 16:55:52,703 - INFO - Database Update Summary
+2026-12-01 16:55:52,703 - INFO - ============================================================
+2026-12-01 16:55:52,703 - INFO - Total articles: 1276
+2026-12-01 16:55:52,703 - INFO - Year range: 2001 - 2026
+2026-12-01 16:55:52,704 - INFO - Articles with DOI: 1276
+2026-12-01 16:55:52,704 - INFO - Articles with authors: 1275
+2026-12-01 16:55:52,704 - INFO - Articles with abstract: 1050
+2026-12-01 16:55:52,704 - INFO - Average citations: 77.6
+2026-12-01 16:55:52,705 - INFO - Total citations: 98967
+2026-12-01 16:55:52,705 - INFO - ============================================================
+2026-12-01 16:55:52,707 - INFO - 📋 Update log saved: /home/runner/work/findsj/findsj/update_log.json
+2026-12-01 16:55:52,707 - INFO - 
 ✅ Database update completed successfully!
